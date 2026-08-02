@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#12141c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Stacks">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Stacks — today's edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <div class="top">
+    <div class="mast">The <em>Daily</em></div>
+    <div class="edition">
+      <b id="ed-date">—</b>
+      <button id="archive-btn" class="archive-btn">archive ▾</button>
+    </div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="counter"><span class="n" id="cnt">— / —</span><span class="lbl" id="clbl">today's edition · then you're done</span></div>
+
+  <div class="deck" id="deck">
+    <div class="loading" id="loading"><span class="spin"></span>pulling today's edition…</div>
+  </div>
+
+  <div class="swipehint" id="swipehint">swipe left to pass · right to keep</div>
+
+  <div class="controls" id="controls" style="display:none">
+    <button class="cbtn skip" id="btn-skip" aria-label="Pass">✕</button>
+    <button class="cbtn keep" id="btn-keep" aria-label="Keep for later">★</button>
+    <button class="cbtn next" id="btn-next" aria-label="Next">→</button>
+  </div>
+
+  <div class="done-screen" id="done">
+    <div class="mark">✓</div>
+    <h3 id="done-title">That's today's edition.</h3>
+    <p id="done-sub">Five things, chosen — no feed, no more. Come back tomorrow for a fresh set.</p>
+    <div class="kept" id="kept-list"></div>
+    <div class="done-actions">
+      <button class="ghost-btn" id="open-archive">Browse the archive</button>
+    </div>
+    <div class="backtomrw" id="mrw">next edition in <span id="countdown">—</span></div>
+  </div>
+
+  <!-- archive drawer -->
+  <div class="drawer-scrim" id="scrim"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-head">
+      <span>Past editions</span>
+      <button class="drawer-close" id="drawer-close">✕</button>
+    </div>
+    <div class="drawer-list" id="drawer-list"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

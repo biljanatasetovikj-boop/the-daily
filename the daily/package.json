@@ -1,0 +1,11 @@
+{
+  "name": "stacks-daily",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Daily — a daily edition of five things worth your attention. No feed, no scroll.",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
